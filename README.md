@@ -67,6 +67,13 @@ to check first.
 
 I could resolve the issue in Edge without changing
 Windows display settings.
+## Supporting Documentation
+
+View the original simulated IT Help Desk ticket,
+including troubleshooting steps, root cause analysis,
+resolution, and verification.
+
+[📄 View Original IT Support Ticket (PDF)](./INC-0001-Edge-Zoom.pdf)
 
 ## Author
 
